@@ -1,6 +1,6 @@
 ### Hi, I'm Nabil 👋
 
-CSE student at East West University. I build **automations and developer tools** that run by themselves for free.
+Software Developer & Team Lead at SecurePay and CSE (Data Science & AI Engineering) student at East West University. I build **automations and developer tools** that run by themselves for free.
 
 - 🤖 Building small, useful tools for people who code with AI agents (Claude Code, Codex, Gemini CLI)
 - ⚙️ Running a fully automated social media page on GitHub Actions: it makes and posts videos every day, with zero servers
@@ -10,6 +10,7 @@ CSE student at East West University. I build **automations and developer tools**
 
 | Project | What it does |
 |---|---|
+| [agent-rules-sync](https://github.com/nabilaraf41/agent-rules-sync) | Write your AI coding rules once and sync them to Claude, Codex, Gemini, Cursor and Copilot |
 | [chat-teleport](https://github.com/nabilaraf41/chat-teleport) | Move an AI coding chat to another PC in one password-locked ZIP, with a 50-question self-test |
 | [fmm-automation](https://github.com/nabilaraf41/fmm-automation) | Builds and posts Reels, photos and Shorts to Facebook, Instagram and YouTube every day on free GitHub Actions |
 | [fmm-codes](https://github.com/nabilaraf41/fmm-codes) | FC Mobile redeem codes, updated every hour ([live site](https://nabilaraf41.github.io/fmm-codes/)) |
@@ -21,4 +22,4 @@ CSE student at East West University. I build **automations and developer tools**
 
 Python · JavaScript · Node.js · GitHub Actions · FFmpeg · Jupyter · Claude Code
 
-<sub>Open to internships and junior roles in 2027 · reach me through GitHub</sub>
+<sub>Connect: [LinkedIn](https://www.linkedin.com/in/md-anwar-nabil-araf-5a2737339/)</sub>
