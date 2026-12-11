@@ -12,6 +12,8 @@ Software Developer & Team Lead at SecurePay and CSE (Data Science & AI Engineeri
 |---|---|
 | [agent-rules-sync](https://github.com/nabilaraf41/agent-rules-sync) | Write your AI coding rules once and sync them to Claude, Codex, Gemini, Cursor and Copilot |
 | [chat-teleport](https://github.com/nabilaraf41/chat-teleport) | Move an AI coding chat to another PC in one password-locked ZIP, with a 50-question self-test |
+| [claude-code-tips](https://github.com/nabilaraf41/claude-code-tips) | Short, practical Claude Code tips, one a day |
+| [til](https://github.com/nabilaraf41/til) | Today I Learned: short notes on problems I hit while building |
 | [fmm-automation](https://github.com/nabilaraf41/fmm-automation) | Builds and posts Reels, photos and Shorts to Facebook, Instagram and YouTube every day on free GitHub Actions |
 | [fmm-codes](https://github.com/nabilaraf41/fmm-codes) | FC Mobile redeem codes, updated every hour ([live site](https://nabilaraf41.github.io/fmm-codes/)) |
 | [Flat_Finder_Dhaka](https://github.com/nabilaraf41/Flat_Finder_Dhaka) | Rental flat finder with user roles and content-based recommendations (Node.js) |
