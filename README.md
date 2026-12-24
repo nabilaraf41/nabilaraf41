@@ -10,6 +10,7 @@ Software Developer & Team Lead at SecurePay and CSE (Data Science & AI Engineeri
 
 | Project | What it does |
 |---|---|
+| [vibe-check](https://github.com/nabilaraf41/vibe-check) | Checks an AI-built app for open databases, exposed keys and missing logins before you share it |
 | [repo-to-game](https://github.com/nabilaraf41/repo-to-game) | Turns a Python repo into a platform game where the code is the level ([play it](https://nabilaraf41.github.io/repo-to-game/)) |
 | [agent-rules-sync](https://github.com/nabilaraf41/agent-rules-sync) | Write your AI coding rules once and sync them to Claude, Codex, Gemini, Cursor and Copilot |
 | [chat-teleport](https://github.com/nabilaraf41/chat-teleport) | Move an AI coding chat to another PC in one password-locked ZIP, with a 50-question self-test |
