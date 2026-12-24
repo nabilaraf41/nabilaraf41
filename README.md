@@ -12,6 +12,7 @@ Software Developer & Team Lead at SecurePay and CSE (Data Science & AI Engineeri
 |---|---|
 | [agent-rules-sync](https://github.com/nabilaraf41/agent-rules-sync) | Write your AI coding rules once and sync them to Claude, Codex, Gemini, Cursor and Copilot |
 | [chat-teleport](https://github.com/nabilaraf41/chat-teleport) | Move an AI coding chat to another PC in one password-locked ZIP, with a 50-question self-test |
+| [mcp-starter](https://github.com/nabilaraf41/mcp-starter) | Small, tested templates for MCP servers in Python and Node |
 | [free-ai-alternatives](https://github.com/nabilaraf41/free-ai-alternatives) | Open-source apps that replace paid AI tools, licence and activity checked every week |
 | [claude-skills-pack](https://github.com/nabilaraf41/claude-skills-pack) | Claude skills for repo care: .gitignore, .env.example, CI failures, leaked keys, good first issues |
 | [secret-sweeper](https://github.com/nabilaraf41/secret-sweeper) | Finds API keys and tokens in your code and git history, with masked output |
